@@ -45,7 +45,7 @@ public class WebConfig implements WebMvcConfigurer {
         dataSource.setUsername("root");
 
         // MySQL password
-        dataSource.setPassword("12345");
+        dataSource.setPassword(System.getenv("DB_PASSWORD"));
 
         return dataSource;
     }
